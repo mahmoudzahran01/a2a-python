@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.4.2](https://github.com/a2aproject/a2a-python/compare/v1.4.1...v1.4.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* **client:** keep 1.0 schemes in dual cards ([#1603](https://github.com/a2aproject/a2a-python/issues/1603)) ([10cb77f](https://github.com/a2aproject/a2a-python/commit/10cb77fc65f4f88b92cc8581454103c3411bb36c))
+* **server:** reject mismatched contextId in LegacyRequestHandler ([#1593](https://github.com/a2aproject/a2a-python/issues/1593)) ([30d03a9](https://github.com/a2aproject/a2a-python/commit/30d03a9fc777bcd16d60775d2d163f039ae6a286))
+* **utils:** reject malformed, site-local hosts ([#1605](https://github.com/a2aproject/a2a-python/issues/1605)) ([6760f73](https://github.com/a2aproject/a2a-python/commit/6760f73387d4181ccc475df9ee771c94245e9870))
+
+
+### Documentation
+
+* **migrations:** fix the SQLite DATABASE_URL example ([#1590](https://github.com/a2aproject/a2a-python/issues/1590)) ([9ee26de](https://github.com/a2aproject/a2a-python/commit/9ee26de2d53cdf0dd6d6818f20a346c466dd43cd))
+* **samples:** match the cluster-mode expected output to exercise.py ([#1597](https://github.com/a2aproject/a2a-python/issues/1597)) ([1fb333d](https://github.com/a2aproject/a2a-python/commit/1fb333db6d90cc9cbf169f871305bc42a91001cf))
+
 ## [1.4.1](https://github.com/a2aproject/a2a-python/compare/v1.4.0...v1.4.1) (2026-12-08)
 
 
